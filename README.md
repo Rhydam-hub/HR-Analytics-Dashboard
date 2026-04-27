@@ -45,7 +45,7 @@ The dataset contains HR-related information such as:
 ---
 
 ## 📸 Dashboard Preview
-![Dashboard](images/dashboard.png)
+![Dashboard](Dashboard.png)
 
 ---
 
